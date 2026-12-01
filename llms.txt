@@ -5,7 +5,7 @@
 Key facts:
 - Use cases: clock-in/out, proof of presence (traceability), service requests, customer satisfaction.
 - Sectors: cleaning, facility management, security, maintenance, healthcare.
-- Integrations: Zapier, Make, Microsoft Power Automate, Google Sheets, Google BigQuery, monday.com, Lucca, Clockify, plus API and webhooks.
+- Integrations (examples): BigQuery, Clockify, Connecteam, Google Sheets, Lucca, Make, Microsoft Power Automate, monday.com, Skello, Timesquare, Zapier, plus webhooks and a REST API. Many more Taqt partner vendors are listed at https://partners.taqt.com/en.
 - QR code pricing: 1 credit per scan, or 1 credit per day (up to 50 scans a day). With a 10,000-credit pack, one credit costs €0.05. 100 free credits at sign-up. TaqtOne and SafeQod: quote from Taqt sales.
 - Included: unlimited users, unlimited workers, unlimited software connections, API access, app generator, online support.
 
@@ -15,6 +15,10 @@ Key facts:
 - [Accueil (français)](https://www.ubiqod.com/fr/): présentation en français
 - [Pricing](https://www.ubiqod.com/pricing/): pay per scan or per day, cost examples and FAQ
 - [Tarifs](https://www.ubiqod.com/fr/tarifs/): tarifs en français
+- [Integrations](https://www.ubiqod.com/integrations/): how data flows to connected software, integration examples, webhooks and REST API
+- [Intégrations](https://www.ubiqod.com/fr/integrations/): intégrations en français
+- [Dynamic QR codes](https://www.ubiqod.com/dynamic-qr-codes/): change content without reprinting, built-in forms, scan statistics, proof of presence with SafeQod and TaqtOne
+- [QR codes dynamiques](https://www.ubiqod.com/fr/qr-code-dynamique/): QR codes dynamiques en français
 
 ## Use cases (taqt.com)
 

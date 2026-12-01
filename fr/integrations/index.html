@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intégrations Ubiqod : connecteurs, webhooks et API</title>
+<meta name="description" content="Envoyez les pointages, passages et avis collectés par QR code, SafeQod ou TaqtOne vers votre SIRH, vos outils de BI ou d’automatisation, via connecteurs, webhooks ou API.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="canonical" href="https://www.ubiqod.com/fr/integrations/">
+<link rel="alternate" hreflang="en" href="https://www.ubiqod.com/integrations/">
+<link rel="alternate" hreflang="fr" href="https://www.ubiqod.com/fr/integrations/">
+<link rel="alternate" hreflang="x-default" href="https://www.ubiqod.com/integrations/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ubiqod by Taqt">
+<meta property="og:title" content="Intégrations Ubiqod : connecteurs, webhooks et API">
+<meta property="og:description" content="Envoyez les pointages, passages et avis collectés par QR code, SafeQod ou TaqtOne vers votre SIRH, vos outils de BI ou d’automatisation, via connecteurs, webhooks ou API.">
+<meta property="og:url" content="https://www.ubiqod.com/fr/integrations/">
+<meta property="og:image" content="https://www.ubiqod.com/assets/og-ubiqod-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.ubiqod.com/fr/integrations/#webpage",
+      "url": "https://www.ubiqod.com/fr/integrations/",
+      "name": "Intégrations Ubiqod : connecteurs, webhooks et API",
+      "description": "Envoyez les pointages, passages et avis collectés par QR code, SafeQod ou TaqtOne vers votre SIRH, vos outils de BI ou d’automatisation, via connecteurs, webhooks ou API.",
+      "inLanguage": "fr",
+      "isPartOf": {
+        "@id": "https://www.ubiqod.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.ubiqod.com/fr/integrations/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.ubiqod.com/fr/integrations/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.ubiqod.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Intégrations",
+          "item": "https://www.ubiqod.com/fr/integrations/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.ubiqod.com/fr/integrations/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Les connecteurs sont-ils payants ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Les connexions logicielles sont illimitées et incluses, quel que soit votre mode de facturation. Vous ne payez que les crédits consommés par vos QR codes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les intégrations fonctionnent-elles avec SafeQod et TaqtOne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. QR codes, SafeQod et TaqtOne utilisent la même plateforme et les mêmes connecteurs : il suffit d’associer vos trackers au connecteur. Certains connecteurs sont pensés pour un usage précis, le pointage par exemple : chaque guide de configuration le précise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on envoyer les mêmes données vers plusieurs logiciels ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Un tracker peut être associé à plusieurs connecteurs, par exemple votre SIRH et un tableur de suivi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que se passe-t-il si mon logiciel est indisponible ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ubiqod retente l’envoi après 60 secondes. Si l’échec persiste, il est enregistré dans l’historique, vous pouvez être alerté par email et renvoyer les données manuellement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle différence entre l’API et les webhooks ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L’API sert à configurer et gérer Ubiqod depuis votre système. Les webhooks et les connecteurs servent à envoyer les données collectées vers vos outils. Les données ne transitent pas par l’API."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mon logiciel n’est pas dans la liste, que faire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consultez la marketplace des partenaires Taqt : votre logiciel y est peut-être déjà. Sinon, un webhook suffit pour tout système capable de recevoir des données, et notre équipe peut vous accompagner."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12 2.2 2.2 4.3-4.4"/></g></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12l1-8Z"/></symbol>
+<symbol id="i-plug" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v4M15 3v4M7 7h10v4a5 5 0 0 1-10 0V7ZM12 16v5"/></g></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-7.5 7.5a2.1 2.1 0 0 1-3-3L18 10l-1.3-1.3a4 4 0 0 1-5-5L13 2.5l-2 2"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></g></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+<symbol id="i-smile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0M9 9.5v.01M15 9.5v.01"/></g></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M4 12h16"/></g></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></g></symbol>
+</svg>
+
+<header class="header">
+  <div class="wrap nav">
+    <a href="../../fr/" class="logo" aria-label="Ubiqod by Taqt, accueil"><img class="logo-img" src="../../assets/ubiqod-logo.png" alt="Ubiqod" width="1321" height="336"><span class="logo-by">by Taqt</span></a>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="../../fr/#capture">Produit</a></li>
+      <li><a href="../../fr/#use-cases">Cas d’usage</a></li>
+      <li><a href="../../fr/integrations/" aria-current="page">Intégrations</a></li>
+      <li><a href="../../fr/#partners">Partenaires</a></li>
+      <li><a href="../../fr/tarifs/">Tarifs</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="nav-aux nav-lang" href="../../integrations/" hreflang="en" lang="en">EN</a>
+      <a class="nav-aux" href="https://app.ubiqod.com/">Se connecter</a>
+      <a class="btn btn-primary btn-sm" href="https://www.taqt.com/fr/contact">Réserver une démo</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero-sm">
+    <div class="wrap">
+      <span class="eyebrow">Intégrations</span>
+      <h1>Connectez le terrain <span class="grad-text">à&nbsp;vos&nbsp;logiciels.</span></h1>
+      <p class="sub">Chaque scan de QR code, de SafeQod ou de badge TaqtOne est transmis en temps réel aux outils que vous utilisez déjà&nbsp;: SIRH, automatisation, tableur, entrepôt de données ou votre propre système.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="https://www.taqt.com/fr/contact">Réserver une démo <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-secondary btn-trial" href="https://app.ubiqod.com/auth/signup">Essai gratuit<small>100 crédits offerts</small></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FONCTIONNEMENT -->
+  <section style="padding-top:24px">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Fonctionnement</span>
+        <h2 class="h2">Du terrain à vos outils, en trois étapes</h2>
+      </div>
+      <div class="cards3">
+        <article class="benefit"><span class="ic ic-blue"><svg><use href="#i-scan"/></svg></span><h3>1. Le tracker collecte</h3><p>QR code imprimé, SafeQod ou badgeuse TaqtOne&nbsp;: chaque scan ou badge crée un événement horodaté.</p></article>
+        <article class="benefit"><span class="ic ic-pink"><svg><use href="#i-check"/></svg></span><h3>2. L’interface précise</h3><p>Le formulaire affiché après le scan indique l’action&nbsp;: arrivée, départ, tâche réalisée, avis, demande d’intervention…</p></article>
+        <article class="benefit"><span class="ic ic-violet"><svg><use href="#i-plug"/></svg></span><h3>3. Le connecteur transmet</h3><p>Vers un ou plusieurs logiciels, en temps réel. Filtrage, historique des envois et renvoi des données manquées sont inclus.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXEMPLES -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Exemples d’intégrations</span>
+        <h2 class="h2">Quelques logiciels déjà connectés à Ubiqod</h2>
+        <p>Ces exemples sont présentés par ordre alphabétique. Ils ne sont qu’une partie des solutions compatibles&nbsp;: de nombreux éditeurs partenaires de Taqt (propreté, maintenance, SIRH, facility management…) sont aussi intégrés à Ubiqod.</p>
+      </div>
+      <div class="int-grid">
+        <article class="int-card"><span class="cat">Suivi des temps</span><h3>Clockify</h3><p>Les pointages d’arrivée et de départ remplissent automatiquement la feuille de temps Clockify, en temps réel.</p><a class="link" href="https://help.taqt.com/portal/en/kb/articles/clockify-timesheet-track-field-workers-activity">Guide de configuration <small>(en anglais)</small> <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">Gestion des équipes terrain</span><h3>Connecteam</h3><p>Vos équipes pointent sur une badgeuse TaqtOne ou un SafeQod, et les pointages arrivent dans Connecteam, où restent vos plannings.</p><a class="link" href="https://help.taqt.com/portal/en/kb/articles/connect-a-physical-time-clock-or-secure-qr-code-to-connecteam">Guide de configuration <small>(en anglais)</small> <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">Entrepôt de données</span><h3>Google BigQuery</h3><p>Chaque événement est disponible pour l’analyse dès sa réception&nbsp;: croisez-le avec vos autres données, dans Looker Studio ou avec une IA.</p><a class="link" href="https://help.taqt.com/portal/en/kb/articles/stream-on-site-activity-data-to-google-bigquery-in-real-time-19-10-2026">Guide de configuration <small>(en anglais)</small> <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">Tableur</span><h3>Google Sheets</h3><p>Les données arrivent en temps réel dans une feuille de calcul, colonne par colonne. L’extension gratuite Feuille de pointage Taqt en fait un suivi des présences.</p><a class="link" href="https://help.taqt.com/portal/fr/kb/articles/suivre-les-passages-des-%C3%A9quipes-avec-google-sheets-et-la-feuille-de-pointage-taqt">Guide de configuration <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">SIRH</span><h3>Lucca</h3><p>Chaque badge ou code PIN est associé à un collaborateur Lucca&nbsp;: les pointages remontent au bon nom, sans ressaisie.</p><a class="link" href="https://help.taqt.com/portal/fr/kb/articles/connecteur-lucca-gestion-des-collaborateur-dans-ubiqod">Guide de configuration <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">Automatisation</span><h3>Make</h3><p>L’application Ubiqod pour Make relie vos QR codes, SafeQod et TaqtOne à des milliers d’applications, sans écrire de code.</p><a class="link" href="https://help.taqt.com/portal/fr/kb/articles/comment-connecter-taqtone-safeqod-et-les-qr-codes-%C3%A0-make">Guide de configuration <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">Écosystème Microsoft</span><h3>Microsoft Power Automate</h3><p>Envoyez vos données vers Excel, Outlook, SharePoint, Power BI, Teams ou Dynamics 365 Business Central.</p><a class="link" href="https://help.taqt.com/portal/fr/kb/articles/envoyer-des-alertes-email-avec-microsoft-power-automate">Guide de configuration <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">Gestion de projets</span><h3>monday.com</h3><p>Un scan de QR code met à jour le statut d’un élément de votre tableau monday.com.</p><a class="link" href="https://help.taqt.com/portal/en/kb/articles/track-monday-status-qr-codes">Guide de configuration <small>(en anglais)</small> <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">Planification et temps</span><h3>Skello</h3><p>Les pointages réalisés sur TaqtOne ou SafeQod sont envoyés à Skello et associés au bon collaborateur.</p><a class="link" href="https://help.taqt.com/portal/fr/kb/articles/envoyer-donnees-skello">Guide de configuration <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">Planification et temps</span><h3>Timesquare</h3><p>Les pointages TaqtOne et SafeQod sont envoyés à Timesquare. Avec SafeQod, vos équipes peuvent aussi ouvrir la pointeuse mobile Timesquare, avec preuve de présence.</p><a class="link" href="https://help.taqt.com/portal/fr/kb/articles/comment-connecter-les-bornes-taqt-a-timesquare">Guide de configuration <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="int-card"><span class="cat">Automatisation</span><h3>Zapier</h3><p>L’application Ubiqod pour Zapier relie vos QR codes, SafeQod et TaqtOne à des milliers d’applications, sans écrire de code.</p><a class="link" href="https://help.taqt.com/portal/en/kb/articles/use-zapier-app-for-ubiqod-to-connect-third-party-software">Guide de configuration <small>(en anglais)</small> <svg><use href="#i-arrow"/></svg></a></article>
+      </div>
+      <p class="note">Vous ne trouvez pas votre logiciel&nbsp;? Il est peut-être déjà intégré&nbsp;: <a href="https://partners.taqt.com/fr">consultez tous les partenaires sur la marketplace Taqt</a>. Sinon, les webhooks et l’API permettent de connecter n’importe quel système.</p>
+    </div>
+  </section>
+
+  <!-- FORMULAIRES EXTERNES -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="partner">
+        <div>
+          <h3>Vous utilisez déjà un outil de formulaires&nbsp;?</h3>
+          <p>Le scan peut ouvrir votre propre formulaire, par exemple Microsoft Forms, Google Forms ou Typeform, avec des paramètres dynamiques comme le site ou l’équipement. Un seul formulaire suffit pour tous vos sites.</p>
+        </div>
+        <a class="btn btn-secondary" href="../../fr/qr-code-dynamique/">QR codes dynamiques <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEBHOOKS ET API -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Pour les équipes techniques</span>
+        <h2 class="h2">Webhooks et API</h2>
+      </div>
+      <div class="cards2">
+        <article class="benefit"><span class="ic ic-pink"><svg><use href="#i-bolt"/></svg></span><h3>Webhooks</h3><p>Pour connecter tout système capable de recevoir une requête HTTP POST. Chaque événement est envoyé au format JSON, avec des en-têtes personnalisés si besoin (clé API, jeton). En cas d’échec, l’envoi est retenté après 60 secondes et vous pouvez être alerté par email.</p><a class="link" href="https://help.taqt.com/portal/fr/kb/articles/r%C3%A9cup%C3%A9ration-des-%C3%A9v%C3%A9nements-et-donn%C3%A9es-sur-ubiqod-le-webhook">Guide des webhooks <svg><use href="#i-arrow"/></svg></a></article>
+        <article class="benefit"><span class="ic ic-blue"><svg><use href="#i-plug"/></svg></span><h3>API REST</h3><p>Pour configurer Ubiqod depuis votre système&nbsp;: trackers, badges, sites. Par exemple, changer le formulaire d’un QR code selon l’heure de la journée, ou synchroniser vos sites avec votre GMAO. Les données collectées, elles, passent par les webhooks et les connecteurs.</p><a class="link" href="https://api.ubiqod.com/documentation/">Documentation de l’API <svg><use href="#i-arrow"/></svg></a></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÉDITEURS -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="partner">
+        <div>
+          <h3>Vous êtes éditeur de logiciel&nbsp;? Enrichissez votre solution avec des données terrain fiables.</h3>
+          <p>API, marque blanche et accompagnement à l’intégration.</p>
+        </div>
+        <a class="btn btn-primary" href="https://www.taqt.com/fr/partner">Devenir partenaire <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">FAQ</span><h2 class="h2">Questions fréquentes</h2></div>
+      <div class="faq">
+        <details open><summary>Les connecteurs sont-ils payants&nbsp;?</summary><p>Non. Les connexions logicielles sont illimitées et incluses, quel que soit votre mode de facturation. Vous ne payez que les crédits consommés par vos QR codes.</p></details>
+        <details><summary>Les intégrations fonctionnent-elles avec SafeQod et TaqtOne&nbsp;?</summary><p>Oui. QR codes, SafeQod et TaqtOne utilisent la même plateforme et les mêmes connecteurs&nbsp;: il suffit d’associer vos trackers au connecteur. Certains connecteurs sont pensés pour un usage précis, le pointage par exemple&nbsp;: chaque guide de configuration le précise.</p></details>
+        <details><summary>Peut-on envoyer les mêmes données vers plusieurs logiciels&nbsp;?</summary><p>Oui. Un tracker peut être associé à plusieurs connecteurs, par exemple votre SIRH et un tableur de suivi.</p></details>
+        <details><summary>Que se passe-t-il si mon logiciel est indisponible&nbsp;?</summary><p>Ubiqod retente l’envoi après 60 secondes. Si l’échec persiste, il est enregistré dans l’historique, vous pouvez être alerté par email et renvoyer les données manuellement.</p></details>
+        <details><summary>Quelle différence entre l’API et les webhooks&nbsp;?</summary><p>L’API sert à configurer et gérer Ubiqod depuis votre système. Les webhooks et les connecteurs servent à envoyer les données collectées vers vos outils. Les données ne transitent pas par l’API.</p></details>
+        <details><summary>Mon logiciel n’est pas dans la liste, que faire&nbsp;?</summary><p>Consultez la <a href="https://partners.taqt.com/fr">marketplace des partenaires Taqt</a>&nbsp;: votre logiciel y est peut-être déjà. Sinon, un webhook suffit pour tout système capable de recevoir des données, et notre équipe peut vous accompagner.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <img class="foot-logo" src="../../assets/ubiqod-logo-white.png" alt="Ubiqod" width="1321" height="336" loading="lazy">
+        <div class="foot-taqt"><span>Un produit</span><img src="../../assets/taqt-logo-white.svg" alt="Taqt" width="40" height="18" loading="lazy"></div>
+      </div>
+      <ul class="foot-links"><li><a href="../../fr/tarifs/">Tarifs</a></li><li><a href="../../fr/integrations/">Intégrations</a></li><li><a href="../../fr/qr-code-dynamique/">QR codes dynamiques</a></li><li><a href="https://help.taqt.com/portal/fr/kb/ubiqod">Centre d’aide</a></li><li><a href="https://www.taqt.com/fr/articles">Blog</a></li><li><a href="https://www.taqt.com/fr/partner">Partenaires</a></li><li><a href="https://www.taqt.com/fr/contact">Contact</a></li><li><a href="https://app.ubiqod.com/">Se connecter</a></li></ul>
+    </div>
+    <div class="foot-uc"><span>Cas d’usage</span><ul><li><a href="https://www.taqt.com/fr/use-cases/pointage">Pointage</a></li><li><a href="https://www.taqt.com/fr/use-cases/tracabilite">Preuve de passage</a></li><li><a href="https://www.taqt.com/fr/use-cases/demandes-intervention">Demandes d’intervention</a></li><li><a href="https://www.taqt.com/fr/use-cases/satisfaction">Satisfaction client</a></li></ul></div>
+    <div class="foot-bottom">
+      <span>© 2026 Taqt</span>
+      <div><a href="https://www.taqt.com/fr/terms">CGU</a><a href="https://www.taqt.com/fr/legal">Mentions légales</a><a href="https://www.iubenda.com/privacy-policy/50772884">Confidentialité</a><a href="https://www.linkedin.com/company/group-taqt/">LinkedIn</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/main.js"></script>
+</body>
+</html>

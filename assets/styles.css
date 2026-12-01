@@ -241,3 +241,18 @@ section{padding:96px 0}
 .foot-uc span{color:var(--gray-400);font-family:var(--font-h);font-weight:600}
 .foot-uc ul{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin:0;padding:0}
 .notfound{min-height:50vh}
+
+/* Pages Intégrations et QR codes dynamiques */
+.cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:960px;margin:0 auto}
+@media(max-width:760px){.cards2{grid-template-columns:1fr}}
+.int-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.int-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.int-grid{grid-template-columns:1fr}}
+.int-card{background:#fff;border:1px solid var(--gray-200);border-radius:var(--r-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.int-card h3{font-size:1.25rem}
+.int-card .cat{font-family:var(--font-h);font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gray-500)}
+.int-card p{color:var(--gray-600);font-size:.9375rem;flex:1}
+.int-card .link{font-size:.9375rem}
+.note{max-width:860px;margin:28px auto 0;text-align:center;color:var(--gray-600)}
+.note a{color:var(--ink);font-weight:600}
+.benefit .link{margin-top:14px}
